@@ -73,7 +73,7 @@ window.TRUBOT_APPS = [
 
   {
     id: "henfocus",
-    name: "Henfocus",
+    name: "Cluckodoro",
     status: "live",
     model: "egg",
     color: "#f3ebde",
@@ -87,8 +87,8 @@ window.TRUBOT_APPS = [
       sections: [
         { title: "Focus", body: "Tap to start an hour. Tap the little clock to pause, and the hen falls asleep." },
         { title: "Eggs", body: "An egg every six minutes, a golden one on the hour, then five minutes' rest." },
-        { title: "The egg tray", body: "Every egg you collect goes into a calendar, one day at a time." },
-        { title: "Nothing else", body: "No sign-up, no ads, no tracking. It never goes online." }
+        { title: "The egg tray", body: "Every egg you collect goes into a calendar, one day at a time, and onto a widget on your home screen." },
+        { title: "Nothing else", body: "No sign-up, no ads, no tracking. Your eggs are backed up only to your own iCloud." }
       ]
     }
   },
