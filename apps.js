@@ -116,6 +116,29 @@ window.TRUBOT_APPS = [
     }
   },
 
+  {
+    id: "lifecard",
+    name: "Life Card",
+    status: "soon",
+    model: "case", icon: "dots",
+    color: "#1a8ff0",
+    thumb: "apps/lifecard.png",
+    tagline: "Your life, one light a second.",
+    desc: "Your whole life on one glass card. Every second, one light goes out.",
+    links: { support: "support.html", privacy: "privacy-lifecard.html" },
+    platform: "iPhone",
+    shots: ["apps/lifecard/1.jpg", "apps/lifecard/2.jpg", "apps/lifecard/3.jpg", "apps/lifecard/4.jpg", "apps/lifecard/5.jpg"],
+    detail: {
+      intro: "Enter your name, your birthday and the day you hope to live to. Every year becomes a tile of light; the years behind you have gone dark.",
+      sections: [
+        { title: "No numbers", body: "The front only shows, quietly, that time is passing." },
+        { title: "Go in", body: "Tap from your whole life to this year, this month, today, this minute, down to the second ticking now." },
+        { title: "A real object", body: "Ray-traced glass in a photo studio. Six colors of light, five materials." },
+        { title: "Life Card +", body: "One purchase adds up to 30 D-day cards. Nothing leaves your iPhone." }
+      ]
+    }
+  },
+
   /* ---- 아래는 예시 자리 (placeholder) ---- */
   ph("tiny-diary", "Tiny Diary", "#ffb347", "lines", "One line a day."),
   ph("sleep-robo", "Sleep Robo", "#9b8cff", "moon", "Wind down with a robot."),
