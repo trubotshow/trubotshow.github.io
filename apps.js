@@ -119,13 +119,13 @@ window.TRUBOT_APPS = [
   {
     id: "lifecard",
     name: "Life Card",
-    status: "soon",
+    status: "live",
     model: "case", icon: "dots",
     color: "#1a8ff0",
     thumb: "apps/lifecard.png",
     tagline: "Your life, one light a second.",
     desc: "Your whole life on one glass card. Every second, one light goes out.",
-    links: { support: "support.html", privacy: "privacy-lifecard.html" },
+    links: { appStore: "https://apps.apple.com/app/id6841567057", support: "support.html", privacy: "privacy-lifecard.html" },
     platform: "iPhone",
     shots: ["apps/lifecard/1.jpg", "apps/lifecard/2.jpg", "apps/lifecard/3.jpg", "apps/lifecard/4.jpg", "apps/lifecard/5.jpg"],
     detail: {
