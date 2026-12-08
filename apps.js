@@ -86,9 +86,10 @@ window.TRUBOT_APPS = [
       intro: "A hen lives on your table. Focus, and she lays you an egg every six minutes, and a golden one on the hour.",
       sections: [
         { title: "Focus", body: "Tap to start an hour. Tap the little clock to pause, and the hen falls asleep." },
-        { title: "Eggs", body: "An egg every six minutes, a golden one on the hour, then five minutes' rest." },
+        { title: "Eggs", body: "An egg every six minutes, a golden one on the hour, and on into the next hour." },
+        { title: "Cluckodoro+", body: "One purchase, once: a felt nest where her eggs hatch into chicks, a rooster, a perch, a water bowl and a wider table." },
         { title: "The egg tray", body: "Every egg you collect goes into a calendar, one day at a time, and onto a widget on your home screen." },
-        { title: "Nothing else", body: "No sign-up, no ads, no tracking. Your eggs are backed up only to your own iCloud." }
+        { title: "Nothing else", body: "No sign-up, no ads, no subscriptions, no tracking. Your eggs are backed up only to your own iCloud." }
       ]
     }
   },
@@ -135,6 +136,28 @@ window.TRUBOT_APPS = [
         { title: "Go in", body: "Tap from your whole life to this year, this month, today, this minute, down to the second ticking now." },
         { title: "A real object", body: "Ray-traced glass in a photo studio. Six colors of light, five materials." },
         { title: "Life Card +", body: "One purchase adds up to 30 D-day cards. Nothing leaves your iPhone." }
+      ]
+    }
+  },
+
+  {
+    id: "scrapit",
+    name: "Scrapit",
+    status: "soon",
+    model: "case", icon: "note",
+    color: "#ffd84d",
+    thumb: "apps/scrapit.png",
+    tagline: "Stick it, crumple it, toss it.",
+    desc: "Paper notes on a wall. Done with one? Crumple it and throw it off the edge.",
+    links: { support: "support.html", privacy: "privacy-scrapit.html" },
+    platform: "iPhone",
+    detail: {
+      intro: "Your notes hang on a wall like real paper. Tap one to lift it, tap again to write. When it's done, press and hold: it crumples into a ball you can fling off the screen.",
+      sections: [
+        { title: "Crumple to delete", body: "Press and hold and the paper folds into a ball, with a crinkle you can feel. Throw it off the edge and it's gone." },
+        { title: "Five kinds of paper", body: "Notes, checklists, voice notes that write themselves, photos as polaroids, and D-day countdowns." },
+        { title: "A wall that fits", body: "Notes find their own spot and the wall zooms to show them all. Up to six pages." },
+        { title: "Nothing else", body: "No sign-up, no ads, no tracking. Voice is turned into text on your iPhone and never saved." }
       ]
     }
   },
