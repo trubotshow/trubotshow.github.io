@@ -54,19 +54,20 @@ window.TRUBOT_APPS = [
     status: "live",
     model: "dice",
     color: "#f4f2ee",
-    tagline: "Just dice. Seriously.",
+    tagline: "Roll it. Log it. Brag about it.",
     wall: { image: "apps/trudice.png" },      /* 임시: 아이콘. 미리보기 사진·영상이 생기면 바꾸기 */
-    desc: "No buttons. No menus. No ads. Hold, shake, let go.",
+    desc: "Dice, a shelf for your board games, and a record of who won. Hold, shake, let go.",
     links: { appStore: "https://apps.apple.com/app/id6833498409", support: "support.html", privacy: "privacy.html" },
     platform: "iPhone & iPad",
-    shots: ["apps/trudice/1.jpg", "apps/trudice/2.jpg", "apps/trudice/3.jpg", "apps/trudice/4.jpg"],
+    shots: ["apps/trudice/1.jpg", "apps/trudice/2.jpg", "apps/trudice/3.jpg", "apps/trudice/4.jpg", "apps/trudice/5.jpg", "apps/trudice/6.jpg"],
     detail: {
-      intro: "Open the app. There are dice. That's the whole app.",
+      intro: "Roll the dice. Write down who won. Bring it up until the next game night.",
       sections: [
-        { title: "Roll", body: "Hold, shake, let go. Flick to throw them that way." },
-        { title: "One to six dice", body: "Spread two fingers to add a die, pinch to take one away." },
-        { title: "The total", body: "When the dice stop, the total floats up in the middle." },
-        { title: "Nothing else", body: "No sign-up, no settings, no ads. It never goes online." }
+        { title: "Roll", body: "Hold, shake, let go. Flick to throw them that way. Spread two fingers for another die, pinch for one less." },
+        { title: "The shelf", body: "Snap your board game boxes and line them up. Keep player count, play time and your house rules inside each box." },
+        { title: "The records", body: "A few taps when a game ends. Full ranking, winner only, loser only, or scores. See who wins the most, by game, person or group." },
+        { title: "Faces", body: "Pick a face for everyone, or make one that looks like you from a selfie. The selfie itself is never saved." },
+        { title: "Stays on your phone", body: "No sign-up. Your records and photos never leave your phone." }
       ]
     }
   },
