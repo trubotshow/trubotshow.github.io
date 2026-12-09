@@ -183,7 +183,7 @@ window.TRUBOT_APPS = [
         { title: "Spin it", body: "Drag to turn, flick to let it glide. It goes round without end and follows your finger." },
         { title: "What to wear", body: "Plan a look for today, tomorrow or any date. The top of the screen shows TODAY, TOMORROW or how long since you last wore it." },
         { title: "Runway and closet", body: "Your looks stand in a row in a lit studio, or three to a row in the closet. Filter by season and occasion." },
-        { title: "Eleven looks free", body: "Plus, bought once, lets you make up to 300." },
+        { title: "Eleven looks free", body: "Clothes Call+, bought once, lets you make up to 300." },
         { title: "Nothing leaves your iPhone", body: "Made on your iPhone with Apple's Vision. No generative AI, no sign-up, no ads. The video you film is deleted once the look is made." }
       ]
     }
