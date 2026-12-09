@@ -150,13 +150,15 @@ window.TRUBOT_APPS = [
     tagline: "Stick it, crumple it, toss it.",
     desc: "Paper notes on a wall. Done with one? Crumple it and throw it off the edge.",
     links: { support: "support.html", privacy: "privacy-scrapit.html" },
-    platform: "iPhone",
+    platform: "iPhone & iPad",
+    shots: ["apps/scrapit/1.jpg", "apps/scrapit/2.jpg", "apps/scrapit/3.jpg", "apps/scrapit/4.jpg", "apps/scrapit/5.jpg", "apps/scrapit/6.jpg"],
     detail: {
       intro: "Your notes hang on a wall like real paper. Tap one to lift it, tap again to write. When it's done, press and hold: it crumples into a ball you can fling off the screen.",
       sections: [
         { title: "Crumple to delete", body: "Press and hold and the paper folds into a ball, with a crinkle you can feel. Throw it off the edge and it's gone." },
         { title: "Five kinds of paper", body: "Notes, checklists, voice notes that write themselves, photos as polaroids, and D-day countdowns." },
-        { title: "A wall that fits", body: "Notes find their own spot and the wall zooms to show them all. Up to six pages." },
+        { title: "A wall that fits", body: "Notes find their own spot and the wall zooms to show them all. Six walls to choose from, one per page." },
+        { title: "One page free", body: "Plus, bought once, adds five more pages." },
         { title: "Nothing else", body: "No sign-up, no ads, no tracking. Voice is turned into text on your iPhone and never saved." }
       ]
     }
