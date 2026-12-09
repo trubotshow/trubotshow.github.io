@@ -164,6 +164,30 @@ window.TRUBOT_APPS = [
     }
   },
 
+  {
+    id: "clothescall",
+    name: "Clothes Call",
+    status: "soon",
+    model: "case", icon: "q",
+    color: "#3366ff",
+    tagline: "A lookbook of you, in 360°.",
+    desc: "Film yourself turning once in an outfit, spin the look with a finger, and pick what to wear tomorrow.",
+    links: { support: "support.html", privacy: "privacy-clothescall.html" },
+    platform: "iPhone",
+    shots: [],
+    detail: {
+      intro: "Put on an outfit and film yourself turning once. Your iPhone cuts you out of the background and makes a look you can spin with your finger.",
+      sections: [
+        { title: "One turn", body: "Film with the front or back camera, or import a video. A single photo works too: tap the person to lift them out." },
+        { title: "Spin it", body: "Drag to turn, flick to let it glide. It goes round without end and follows your finger." },
+        { title: "What to wear", body: "Plan a look for today, tomorrow or any date. The top of the screen shows TODAY, TOMORROW or how long since you last wore it." },
+        { title: "Runway and closet", body: "Your looks stand in a row in a lit studio, or three to a row in the closet. Filter by season and occasion." },
+        { title: "Eleven looks free", body: "Plus, bought once, lets you make up to 300." },
+        { title: "Nothing leaves your iPhone", body: "Made on your iPhone with Apple's Vision. No generative AI, no sign-up, no ads. The video you film is deleted once the look is made." }
+      ]
+    }
+  },
+
   /* ---- 아래는 예시 자리 (placeholder) ---- */
   ph("tiny-diary", "Tiny Diary", "#ffb347", "lines", "One line a day."),
   ph("sleep-robo", "Sleep Robo", "#9b8cff", "moon", "Wind down with a robot."),
