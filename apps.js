@@ -1,7 +1,7 @@
 /*! © 2026 Trubotshow. All rights reserved. Trubot™, the Trubot character and Trubotshow™ belong to Trubotshow. Not open source: no license is granted. https://trubotshow.com/rights.html */
 /* =========================================================
    앱 목록 — 새 앱을 만들면 여기에 하나 추가(또는 예시 자리 하나를 교체)하면 끝!
-   메인 화면에서 Trubot 주위를 도는 3D 오브제가 이 목록으로 만들어져요.
+   홈과 앱 목록, 상세 페이지가 이 정보를 함께 사용해요. tagline은 기능을 짧게 적어 주세요.
 
    status (상태):
      "live"  = 출시됨 (links.appStore 에 App Store 주소를 넣어 주세요)
@@ -31,7 +31,7 @@ window.TRUBOT_APPS = [
     model: "case", icon: "o",
     color: "#5ef4dc",
     thumb: "apps/backoff.png",
-    tagline: "Trubot watches your tech neck.",
+    tagline: "Get an alert when you lean too close.",
     desc: "A tiny Mac app. Lean toward the screen and Trubot pops out of the notch.",
     links: { appStore: "https://apps.apple.com/app/id6834271182", support: "support.html", privacy: "privacy-backoff.html" },
     platform: "Mac",
@@ -54,12 +54,13 @@ window.TRUBOT_APPS = [
     status: "live",
     model: "dice",
     color: "#f4f2ee",
-    tagline: "Roll it. Log it. Brag about it.",
+    thumb: "apps/trudice.png",
+    tagline: "Roll dice and keep score on game night.",
     wall: { image: "apps/trudice.png" },      /* 임시: 아이콘. 미리보기 사진·영상이 생기면 바꾸기 */
     desc: "Dice, a shelf for your board games, and a record of who won. Hold, shake, let go.",
     links: { appStore: "https://apps.apple.com/app/id6833498409", support: "support.html", privacy: "privacy.html" },
     platform: "iPhone & iPad",
-    shots: ["apps/trudice/1.jpg", "apps/trudice/2.jpg", "apps/trudice/3.jpg", "apps/trudice/4.jpg", "apps/trudice/5.jpg", "apps/trudice/6.jpg"],
+    shots: ["apps/trudice/1.jpg?v=1.2", "apps/trudice/2.jpg?v=1.2", "apps/trudice/3.jpg?v=1.2", "apps/trudice/4.jpg?v=1.2", "apps/trudice/5.jpg?v=1.2", "apps/trudice/6.jpg?v=1.2", "apps/trudice/7.jpg?v=1.2", "apps/trudice/8.jpg?v=1.2"],
     detail: {
       intro: "Roll the dice. Write down who won. Bring it up until the next game night.",
       sections: [
@@ -67,7 +68,7 @@ window.TRUBOT_APPS = [
         { title: "The shelf", body: "Snap your board game boxes and line them up. Keep player count, play time and your house rules inside each box." },
         { title: "The records", body: "A few taps when a game ends. Full ranking, winner only, loser only, or scores. See who wins the most, by game, person or group." },
         { title: "Faces", body: "Pick a face for everyone, or make one that looks like you from a selfie. The selfie itself is never saved." },
-        { title: "Stays on your phone", body: "No sign-up. Your records and photos never leave your phone." }
+        { title: "Stays on your phone", body: "No sign-up. Your records and photos stay on your device unless you share or export them." }
       ]
     }
   },
@@ -78,16 +79,17 @@ window.TRUBOT_APPS = [
     status: "live",
     model: "egg",
     color: "#f3ebde",
-    tagline: "Focus for an hour. Collect the eggs.",
-    desc: "A focus clock with a hen on your table. Every six minutes of focus, she lays you an egg.",
+    thumb: "apps/henfocus.png",
+    tagline: "Collect eggs as your focus timer runs.",
+    desc: "A focus clock with a hen on your table. Every ten minutes of focus, she lays you an egg.",
     links: { appStore: "https://apps.apple.com/app/id6833814588", support: "support.html", privacy: "privacy-henfocus.html" },
     platform: "iPhone & iPad",
-    shots: ["apps/henfocus/1.jpg", "apps/henfocus/2.jpg", "apps/henfocus/3.jpg", "apps/henfocus/4.jpg", "apps/henfocus/5.jpg"],
+    shots: ["apps/henfocus/1.jpg?v=1.4", "apps/henfocus/2.jpg?v=1.4", "apps/henfocus/3.jpg?v=1.4", "apps/henfocus/4.jpg?v=1.4", "apps/henfocus/5.jpg?v=1.4", "apps/henfocus/6.jpg?v=1.4"],
     detail: {
-      intro: "A hen lives on your table. Focus, and she lays you an egg every six minutes, and a golden one on the hour.",
+      intro: "A hen lives on your table. Focus, and she lays you an egg every ten minutes, and a golden one on the hour.",
       sections: [
         { title: "Focus", body: "Tap to start an hour. Tap the little clock to pause, and the hen falls asleep." },
-        { title: "Eggs", body: "An egg every six minutes, a golden one on the hour, and on into the next hour." },
+        { title: "Eggs", body: "An egg every ten minutes, a golden one on the hour, and on into the next hour." },
         { title: "Cluckodoro+", body: "One purchase, once: a felt nest where her eggs hatch into chicks, a rooster, a perch, a water bowl and a wider table." },
         { title: "The egg tray", body: "Every egg you collect goes into a calendar, one day at a time, and onto a widget on your home screen." },
         { title: "Nothing else", body: "No sign-up, no ads, no subscriptions, no tracking. Your eggs are backed up only to your own iCloud." }
@@ -102,7 +104,7 @@ window.TRUBOT_APPS = [
     model: "case",
     color: "#f2f2f7",
     thumb: "apps/earthtalk.png",
-    tagline: "Every language, face to face.",
+    tagline: "Translate face-to-face conversations.",
     desc: "A translator you put between two people. Speak, and your words cross the middle as light, in their language.",
     links: { appStore: "https://apps.apple.com/app/id6838726437", support: "support.html", privacy: "privacy-earthtalk.html" },
     platform: "iPhone",
@@ -125,11 +127,11 @@ window.TRUBOT_APPS = [
     model: "case", icon: "dots",
     color: "#1a8ff0",
     thumb: "apps/lifecard.png",
-    tagline: "Your life, one light a second.",
+    tagline: "See your life as a grid of fading lights.",
     desc: "Your whole life on one glass card. Every second, one light goes out.",
     links: { appStore: "https://apps.apple.com/app/id6841567057", support: "support.html", privacy: "privacy-lifecard.html" },
     platform: "iPhone",
-    shots: ["apps/lifecard/1.jpg", "apps/lifecard/2.jpg", "apps/lifecard/3.jpg", "apps/lifecard/4.jpg", "apps/lifecard/5.jpg"],
+    shots: ["apps/lifecard/1.jpg?v=1.0", "apps/lifecard/2.jpg?v=1.0", "apps/lifecard/3.jpg?v=1.0", "apps/lifecard/4.jpg?v=1.0", "apps/lifecard/5.jpg?v=1.0", "apps/lifecard/6.jpg?v=1.0"],
     detail: {
       intro: "Enter your name, your birthday and the day you hope to live to. Every year becomes a tile of light; the years behind you have gone dark.",
       sections: [
@@ -148,7 +150,7 @@ window.TRUBOT_APPS = [
     model: "case", icon: "note",
     color: "#ffd84d",
     thumb: "apps/scrapit.png",
-    tagline: "Stick it, crumple it, toss it.",
+    tagline: "Pin paper notes, photos, and lists to a wall.",
     desc: "Paper notes on a wall. Done with one? Crumple it and throw it off the edge.",
     links: { support: "support.html", privacy: "privacy-scrapit.html" },
     platform: "iPhone & iPad",
@@ -168,14 +170,23 @@ window.TRUBOT_APPS = [
   {
     id: "clothescall",
     name: "Clothes Call",
-    status: "soon",
+    status: "live",
     model: "case", icon: "q",
     color: "#3366ff",
-    tagline: "A lookbook of you, in 360°.",
+    thumb: "apps/clothescall.png",
+    tagline: "Plan outfits with a 360° lookbook.",
     desc: "Film yourself turning once in an outfit, spin the look with a finger, and pick what to wear tomorrow.",
-    links: { support: "support.html", privacy: "privacy-clothescall.html" },
+    links: { appStore: "https://apps.apple.com/app/id6845085398", support: "support.html", privacy: "privacy-clothescall.html" },
     platform: "iPhone",
-    shots: [],
+    shotAlts: [
+      "What to wear? Five outfits with Leather & Lace in front.",
+      "Give it a spin. View the same outfit from the front, side, and back.",
+      "Plan ahead. Pick a date for an outfit on the calendar.",
+      "Record a spin. Film a turn or add a photo or video.",
+      "All four seasons. Browse outfits in the closet.",
+      "Find the right look. Tag an outfit by season and occasion."
+    ],
+    shots: ["apps/clothescall/1.jpg", "apps/clothescall/2.jpg", "apps/clothescall/3.jpg", "apps/clothescall/4.jpg", "apps/clothescall/5.jpg", "apps/clothescall/6.jpg"],
     detail: {
       intro: "Put on an outfit and film yourself turning once. Your iPhone cuts you out of the background and makes a look you can spin with your finger.",
       sections: [
@@ -183,7 +194,7 @@ window.TRUBOT_APPS = [
         { title: "Spin it", body: "Drag to turn, flick to let it glide. It goes round without end and follows your finger." },
         { title: "What to wear", body: "Plan a look for today, tomorrow or any date. The top of the screen shows TODAY, TOMORROW or how long since you last wore it." },
         { title: "Runway and closet", body: "Your looks stand in a row in a lit studio, or three to a row in the closet. Filter by season and occasion." },
-        { title: "Eleven looks free", body: "Clothes Call+, bought once, lets you make up to 300." },
+        { title: "30 looks free", body: "Clothes Call+, bought once, lets you make up to 300." },
         { title: "Nothing leaves your iPhone", body: "Made on your iPhone with Apple's Vision. No generative AI, no sign-up, no ads. The video you film is deleted once the look is made." }
       ]
     }

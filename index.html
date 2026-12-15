@@ -3,15 +3,15 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<style id="paint">html{background:#bcced4}</style>
+<style id="paint">html{background:#ffffff}</style>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Trubotshow — Small, warm apps for iPhone, iPad and Mac</title>
-<meta name="description" content="Small, warm apps for Apple devices. 1% for me, 99% for you. Charging in Seoul.">
+<meta name="description" content="Small, warm apps for iPhone, iPad, and Mac. Made in Seoul.">
 <meta name="author" content="Trubotshow">
 <meta name="copyright" content="© 2026 Trubotshow. All rights reserved. Trubot and Trubotshow are trademarks of Trubotshow.">
-<meta name="theme-color" content="#bcced4">
+<meta name="theme-color" content="#ffffff">
 <meta property="og:title" content="Trubotshow">
-<meta property="og:description" content="Small, warm apps for Apple devices. 1% for me, 99% for you.">
+<meta property="og:description" content="Small, warm apps for iPhone, iPad, and Mac. Made in Seoul.">
 <link rel="canonical" href="https://trubotshow.com/">
 <meta property="og:url" content="https://trubotshow.com/">
 <meta property="og:type" content="website">
@@ -26,7 +26,7 @@
 <link rel="apple-touch-icon" href="icon-180.png?v=57">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="style.css?v=57">
+<link rel="stylesheet" href="style.css?v=58">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
  {"@type":"Organization","@id":"https://trubotshow.com/#org","name":"Trubotshow","url":"https://trubotshow.com/","logo":"https://trubotshow.com/icon-512.png","email":"trubotshow@gmail.com","sameAs":["https://www.instagram.com/trubotshow/"]},
@@ -35,36 +35,46 @@
 </script>
 </head>
 <body>
-<video class="bg" autoplay muted loop playsinline preload="auto" aria-hidden="true" tabindex="-1"><source src="studio-tall.mp4?v=8" type="video/mp4" media="(max-aspect-ratio: 17/20)"><source src="studio-wide.mp4?v=8" type="video/mp4"></video>
 
-<main class="page">
-  <header>
-    <h1>Trubotshow</h1>
-    <p>Small, warm apps for Apple devices 🍎<br>1% for me<br>99% for you<br>Charging in Seoul 🔋</p>
+<header class="site"><div class="wrap">
+  <a class="brand" href="index.html">Trubotshow</a>
+  <nav>
+    <a href="#apps">Apps</a>
+    <a href="support.html">Support</a>
+  </nav>
+</div></header>
+
+
+<main class="wrap catalog">
+  <header class="intro">
+    <h1>Small, warm apps.</h1>
+    <p>Made in Seoul for iPhone, iPad, and Mac.</p>
   </header>
-
-  <section>
-    <h2>Apps</h2>
-    <ul class="apps">
-      <li><a href="app.html?id=backoff"><b>Back Off</b><span>Trubot watches your tech neck. For Mac.</span><em>Available now</em></a></li>
-      <li><a href="app.html?id=trudice"><b>Trudice</b><span>Just dice. Seriously.</span><em>Available now</em></a></li>
-      <li><a href="app.html?id=henfocus"><b>Cluckodoro</b><span>Focus for an hour. Collect the eggs.</span><em>Available now</em></a></li>
-      <li><a href="app.html?id=earthtalk"><b>Earthtalk</b><span>Every language, face to face.</span><em>Available now</em></a></li>
-      <li><a href="app.html?id=lifecard"><b>Life Card</b><span>Your life, one light a second.</span><em>Available now</em></a></li>
-      <li><a href="app.html?id=scrapit"><b>Scrapit</b><span>Stick it, crumple it, toss it.</span><em>Coming soon</em></a></li>
-      <li><div><b>?</b><span>More in the box. Opening one by one.</span></div></li>
-    </ul>
+  <section id="apps" aria-labelledby="catalog-title">
+    <div class="catalog-head">
+      <h2 id="catalog-title">Apps</h2>
+      <div class="filters" role="group" aria-label="Filter by device" hidden>
+        <button aria-pressed="true">All</button>
+        <button aria-pressed="false">iPhone</button>
+        <button aria-pressed="false">iPad</button>
+        <button aria-pressed="false">Mac</button>
+      </div>
+    </div>
+    <div data-app-list aria-live="polite"><p>Enable JavaScript to browse the apps, or <a href="support.html">contact support</a>.</p></div>
   </section>
-
-  <footer>
-    <nav>
-      <a href="support.html">Support</a>
-      <a href="rights.html">Rights</a>
-      <a href="https://www.instagram.com/trubotshow/" target="_blank" rel="noopener">Instagram</a>
-      <a href="mailto:trubotshow@gmail.com">trubotshow@gmail.com</a>
-    </nav>
-    <p>© 2026 Trubotshow · All rights reserved. Trubot™ and Trubotshow™ are trademarks of Trubotshow.</p>
-  </footer>
 </main>
+
+<footer><div class="wrap">
+  <span>© 2026 Trubotshow · All rights reserved</span>
+  <nav>
+    <a href="mailto:trubotshow@gmail.com">trubotshow@gmail.com</a>
+    <a href="https://www.instagram.com/trubotshow/" target="_blank" rel="noopener">Instagram</a>
+    <a href="support.html">Support</a>
+    <a href="rights.html">Rights</a>
+  </nav>
+  <p class="marks">Trubot™ and Trubotshow™ are trademarks of Trubotshow. The Trubot character, this site's design and its code may not be copied or reused without permission.</p>
+</div></footer>
+<script src="apps.js?v=59"></script>
+<script src="pages.js?v=59"></script>
 </body>
 </html>

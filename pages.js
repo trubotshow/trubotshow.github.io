@@ -1,40 +1,51 @@
 /*! © 2026 Trubotshow. All rights reserved. Trubot™, the Trubot character and Trubotshow™ belong to Trubotshow. Not open source: no license is granted. https://trubotshow.com/rights.html */
-/* Renders the Apps list (apps.html) and one app's page (app.html?id=...) from apps.js. */
+/* Renders the shared list (index.html, apps.html) and one app's page (app.html?id=...) from apps.js. */
 (function () {
   var APPS = window.TRUBOT_APPS || [];
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
   function el(text, tag, cls) { tag = tag || "span"; return "<" + tag + (cls ? ' class="' + cls + '"' : "") + ">" + esc(text) + "</" + tag + ">"; }
-  var COMING = "Coming soon", LIVE = "Available now";
-  function status(a) { return a.status === "live" ? LIVE : COMING; }
-  // a little picture for each app: the icon if there is one, otherwise a frosted square with its color inside
+  function status(a) { return a.status === "live" ? "" : "Coming soon"; }
   function thumb(a) {
-    if (a.thumb) return '<div class="thumb"><img src="' + esc(a.thumb) + '" alt=""></div>';
-    if (a.model === "dice") return '<div class="thumb"><img src="apps/trudice.png" alt=""></div>';
-    if (a.model === "egg") return '<div class="thumb egg"><svg viewBox="0 0 56 56" aria-hidden="true"><defs><radialGradient id="eggfill" cx="38%" cy="30%" r="80%"><stop offset="0" stop-color="#dba777"/><stop offset="1" stop-color="#96592f"/></radialGradient></defs><path d="M28 8c9 0 16 14.5 16 24S37 48 28 48s-16-6.500-16-16S19 8 28 8z" fill="url(#eggfill)"/></svg></div>';
-    return '<div class="thumb frost" style="--c:' + esc(a.color || "#ccc") + '"><i></i></div>';
+    return a.thumb ? '<img class="thumb" src="' + esc(a.thumb) + '" alt="" width="76" height="76">' : "";
   }
 
   var list = document.querySelector("[data-app-list]");
   if (list) {
-    var made = APPS.filter(function (a) { return !a.placeholder; });
-    var boxes = APPS.filter(function (a) { return a.placeholder; });
-    list.innerHTML = made.map(function (a) {
-      var row = thumb(a) + '<div class="app-row-text">' + el(a.name, "div", "app-row-name") + el(a.tagline, "div", "app-row-tag") + '</div>' +
-        '<div class="app-row-side">' + el(status(a), "span", "led") + (a.detail ? '<span class="arrow">→</span>' : "") + '</div>';
-      // nothing to read yet: a plain row, not a link to an empty page
-      return a.detail ? '<a class="app-row" href="app.html?id=' + encodeURIComponent(a.id) + '">' + row + '</a>' : '<div class="app-row">' + row + '</div>';
-    }).join("") + (boxes.length ? '<div class="app-row app-row-q" aria-label="Coming soon"><div class="thumb q">?</div></div>' : "");
+    var apps = APPS.filter(function (a) { return !a.placeholder; });
+    var filters = document.querySelector(".filters");
+    function render(platform) {
+      list.innerHTML = apps.filter(function (a) {
+        return platform === "All" || (a.platform || "").split(" & ").includes(platform);
+      }).sort(function (a, b) {
+        return Number(b.status === "live") - Number(a.status === "live");
+      }).map(function (a) {
+        var name = el(a.name, "span", "app-name");
+        var availability = a.status === "live" ? "" : el(status(a), "small", "soon");
+        var row = '<span class="app-title">' + name + availability + '</span>' +
+          el(a.tagline, "span", "summary") + el(a.platform || "", "span", "device");
+        if (!a.detail) return '<div class="app-row">' + row + '</div>';
+        return '<a class="app-row" href="app.html?id=' + encodeURIComponent(a.id) + '">' + row +
+          '<svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 10h15m-6-6 6 6-6 6"/></svg></a>';
+      }).join("");
+    }
+    render("All");
+    filters.hidden = false;
+    filters.addEventListener("click", function (event) {
+      var button = event.target.closest("button");
+      if (!button) return;
+      filters.querySelectorAll("button").forEach(function (item) {
+        item.setAttribute("aria-pressed", String(item === button));
+      });
+      render(button.textContent);
+    });
   }
 
   var page = document.querySelector("[data-app-page]");
   if (page) {
     var id = new URLSearchParams(location.search).get("id");
-    var a = APPS.filter(function (x) { return x.id === id; })[0] || APPS[0];
-    if (!a) return;
-    if (a.placeholder) {
-      page.innerHTML = '<a class="back" href="apps.html">← All apps</a>' +
-        '<div class="app-hero"><div class="thumb frost" style="--c:' + esc(a.color) + '"><i></i><b>?</b></div><div>' + el(COMING, "div", "led") + '<h1>?</h1></div></div>' +
-        el("Still inside its box. Opening soon.", "p", "lead");
+    var a = APPS.find(function (item) { return !item.placeholder && item.id === id; });
+    if (!a) {
+      page.innerHTML = '<h1>App not found</h1><a class="back" href="apps.html">← All apps</a>';
       return;
     }
     document.title = a.name + " — Trubotshow";
@@ -58,20 +69,24 @@
     }
     var d = a.detail || {}, h = "";
     h += '<a class="back" href="apps.html">← All apps</a>';
-    h += '<div class="app-hero">' + thumb(a) + '<div>' + el(status(a), "div", "led") + el(a.name, "h1") + el(a.tagline, "p", "tag") + '</div></div>';
+    h += '<div class="app-hero">' + thumb(a) + '<div>' + el(a.name, "h1") + el([a.platform, status(a)].filter(Boolean).join(" · "), "p", "tag") + '</div></div>';
     h += el(d.intro || a.desc, "p", "lead");
     if (a.links && a.links.appStore) h += '<p class="get"><a class="store-btn" href="' + esc(a.links.appStore) + '" target="_blank" rel="noopener">' +
-      (a.platform === "Mac" ? "Mac App Store" : "App Store") + ' ↗</a>' + (a.platform ? el(a.platform, "span", "tag") : "") + '</p>';
+      (a.platform === "Mac" ? "Mac App Store" : "App Store") + ' ↗</a></p>';
     // screenshots in a row that slides sideways (swipe, trackpad, or the arrows)
     if (a.shots && a.shots.length) {
       h += '<div class="shots-wrap"><div class="shots' + (a.wideShots ? " wide" : "") + '" tabindex="0" aria-label="Screenshots">' +
-        a.shots.map(function (src, k) { return '<img src="' + esc(src) + '" alt="' + esc(a.name) + ' screenshot ' + (k + 1) + '" loading="lazy">'; }).join("") +
+        a.shots.map(function (src, k) {
+          var alt = (a.shotAlts && a.shotAlts[k]) || a.name + " screenshot " + (k + 1);
+          return '<div class="shot"><img alt="' + esc(alt) + '">' +
+            '<button class="shot-retry" hidden aria-label="Retry screenshot ' + (k + 1) + '">Try again</button></div>';
+        }).join("") +
         '</div><button class="shot-nav prev" aria-label="Previous screenshot">‹</button><button class="shot-nav next" aria-label="Next screenshot">›</button></div>';
     }
     if (d.sections) {
       h += '<h2>What it does</h2><div class="features">';
-      d.sections.forEach(function (s, k) {
-        h += '<div class="feature"><div class="num">' + String(k + 1).padStart(2, "0") + '</div>' + el(s.title, "h3") + el(s.body, "p") + '</div>';
+      d.sections.forEach(function (s) {
+        h += '<div class="feature">' + el(s.title, "h3") + el(s.body, "p") + '</div>';
       });
       h += '</div>';
     }
@@ -82,10 +97,34 @@
     if (more.length) h += '<p class="app-links">' + more.join("") + '</p>';
     page.innerHTML = h;
     var strip = page.querySelector(".shots");
-    if (strip) page.querySelectorAll(".shot-nav").forEach(function (btn) {
+    if (!strip) return;
+    // Reserve each slot before loading. Retry a failed request once, then let the visitor retry.
+    strip.querySelectorAll(".shot").forEach(function (slot, i) {
+      var img = slot.querySelector("img"), retry = slot.querySelector("button");
+      var url = new URL(a.shots[i], document.baseURI);
+      var tried = false;
+      function reload() {
+        retry.hidden = true;
+        url.searchParams.set("retry", Date.now());
+        img.src = url.href;
+      }
+      img.addEventListener("error", function () {
+        img.hidden = true;
+        if (!tried) {
+          tried = true;
+          setTimeout(reload, 800);
+        } else {
+          retry.hidden = false;
+        }
+      });
+      img.addEventListener("load", function () { img.hidden = false; });
+      retry.addEventListener("click", reload);
+      img.src = url.href;
+    });
+    page.querySelectorAll(".shot-nav").forEach(function (btn) {
       btn.addEventListener("click", function () {
-        var step = (strip.querySelector("img") || strip).getBoundingClientRect().width + 12;
-        strip.scrollBy({ left: btn.classList.contains("next") ? step : -step, behavior: "smooth" });
+        var step = strip.firstElementChild.getBoundingClientRect().width + parseFloat(getComputedStyle(strip).columnGap);
+        strip.scrollBy({ left: btn.classList.contains("next") ? step : -step, behavior: "auto" });
       });
     });
   }
