@@ -203,6 +203,54 @@ window.TRUBOT_APPS = [
     }
   },
 
+  {
+    "id": "fridge",
+    "name": "Fridge - What’s for Dinner?",
+    "status": "soon",
+    "model": "case",
+    "icon": "bang",
+    "color": "#246357",
+    "thumb": "apps/fridge.png",
+    "tagline": "Track groceries, dates & lists",
+    "desc": "Check the fridge before you shop. See what’s left, what to use first and what to pick up on the way home.",
+    "links": {
+      "support": "support.html",
+      "privacy": "privacy-fridge.html"
+    },
+    "platform": "iPhone",
+    "shots": [
+      "apps/fridge/1.jpg",
+      "apps/fridge/2.jpg",
+      "apps/fridge/3.jpg",
+      "apps/fridge/4.jpg"
+    ],
+    "detail": {
+      "intro": "Check the fridge before you shop. See what’s left, what to use first and what to pick up on the way home.",
+      "sections": [
+        {
+          "title": "Look inside",
+          "body": "Open the fridge or freezer to see your groceries on the shelves. Check upcoming dates and update the amount left with a tap."
+        },
+        {
+          "title": "Shopping notes",
+          "body": "Write down what you need. Tap the circle on each note as you shop, then move checked items into your kitchen together."
+        },
+        {
+          "title": "Add by voice or photo",
+          "body": "Say “Add two cartons of milk and three apples” or review items read from a receipt. You can always type instead."
+        },
+        {
+          "title": "Beyond the fridge",
+          "body": "Keep pantry food in the upper cupboard and household supplies in the lower one. Track when to replace everyday essentials."
+        },
+        {
+          "title": "On your device",
+          "body": "No account or ads. Your inventory and shopping list stay on your device. Export a backup to a file and restore it when needed."
+        }
+      ]
+    }
+  },
+
   /* ---- 아래는 예시 자리 (placeholder) ---- */
   ph("tiny-diary", "Tiny Diary", "#ffb347", "lines", "One line a day."),
   ph("sleep-robo", "Sleep Robo", "#9b8cff", "moon", "Wind down with a robot."),
