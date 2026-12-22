@@ -17,6 +17,7 @@ body {
   overflow-wrap: anywhere;
 }
 h1,h2,h3,p { margin: 0; }
+:lang(ko) { word-break: keep-all; }   /* Korean breaks between words, not inside them */
 h1,h2,h3 { font-weight: 570; line-height: 1.15; letter-spacing: -.036em; text-wrap: balance; }
 a { color: inherit; text-underline-offset: .22em; text-decoration-thickness: 1px; }
 a:hover { text-decoration-color: var(--muted); }
@@ -87,8 +88,8 @@ a:hover { text-decoration-color: var(--muted); }
 .app-hero h1, .app-hero .tag { margin: 0; }
 .app-hero .get { margin-left: auto; }
 .doc .lead { font-size: 19px; margin-block: 24px; text-wrap: pretty; line-height: 1.5; }
-.store-btn { display: inline-block; padding: 8px 20px; border-radius: 99px; background: var(--ink); color: white; font-size: 15px; font-weight: 550; text-decoration: none; }
-.store-btn:hover { background: #333; }
+.store-btn { display: inline-block; padding: 8px 20px; border-radius: 99px; background: #f0f0f2; color: var(--ink); font-size: 15px; font-weight: 600; text-decoration: none; }
+.store-btn:hover { background: #e4e4e7; }
 .store-btn:focus-visible { outline-color: var(--ink); }
 .feature { padding-block: 20px; border-top: 1px solid var(--line); }
 .feature h3 { margin: 0 0 6px; }
