@@ -75,6 +75,10 @@ a:hover { text-decoration-color: var(--muted); }
 .back { display: inline-block; margin-bottom: 28px; font-size: 15px; color: var(--muted); text-decoration: none; }
 .back:hover { text-decoration: underline; }
 .back + .label { display: none; }
+.bar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 18px; }
+.bar .back { margin: 0; }
+.share { display: flex; align-items: center; gap: 7px; min-height: 44px; padding: 0; border: 0; background: none; color: var(--ink); font: inherit; font-size: 15px; letter-spacing: inherit; cursor: pointer; }
+.share:hover span { text-decoration: underline; text-underline-offset: .22em; }
 .card { padding-block: 22px; margin-top: 28px; border-block: 1px solid var(--line); }
 .card .tag { margin-bottom: 0; }
 .mail { font-size: 20px; font-weight: 550; }
@@ -116,7 +120,7 @@ footer .marks { width: 100%; font-size: 12px; }
   .brand { font-size: 21px; }
   .intro p { font-size: 16px; margin-top: 10px; }
   .app-hero { gap: 14px; }
-  .app-hero h1 { font-size: 26px; }
+  .app-hero h1 { font-size: 24px; }
   .app-hero .tag { font-size: 14.5px; line-height: 1.35; margin-top: 4px; }
   .thumb { width: 68px; }
   .doc .lead { font-size: 17px; }

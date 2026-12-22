@@ -105,25 +105,27 @@ window.TRUBOT_APPS = [
   },
 
   {
-    id: "backoff",
-    name: "Back Off",
+    id: "backoff",      // the address given to the App Store: keep it, though the app is now called Tech Neck Alert
+    name: "Tech Neck Alert",
     status: "live",
     model: "case", icon: "o",
     color: "#5ef4dc",
-    thumb: "apps/backoff.png?v=2",
-    tagline: "Get an alert when you lean too close.",
-    desc: "A tiny Mac app. Lean toward the screen and Trubot pops out of the notch.",
+    thumb: "apps/backoff.png?v=1.2",
+    tagline: "Your notch glows if you slouch.",
+    desc: "When your neck creeps toward the screen, a soft color glows around your MacBook's notch.",
     links: { appStore: "https://apps.apple.com/app/id6834271182", support: "support.html", privacy: "privacy-backoff.html" },
     platform: "Mac",
-    shots: ["apps/backoff/1.jpg", "apps/backoff/2.jpg", "apps/backoff/3.jpg", "apps/backoff/4.jpg", "apps/backoff/5.jpg", "apps/backoff/6.jpg"],
+    shots: ["apps/backoff/1.jpg?v=1.2", "apps/backoff/2.jpg?v=1.2", "apps/backoff/3.jpg?v=1.2", "apps/backoff/4.jpg?v=1.2", "apps/backoff/5.jpg?v=1.2", "apps/backoff/6.jpg?v=1.2", "apps/backoff/7.jpg?v=1.2"],
     wideShots: true,
     detail: {
-      intro: "Lean toward the screen and Trubot pops out of the notch to give you a look. Sit back and he smiles.",
+      intro: "When your neck creeps toward the screen, a soft color glows around your MacBook's notch. Sit up and it fades away.",
       sections: [
-        { title: "Lean in, he's out", body: "When your head creeps forward and stays there, Trubot grows out of the notch." },
-        { title: "Sit back, get a smile", body: "Fix your posture and he calms down and slips back in." },
-        { title: "Private", body: "A quick look once a minute. Each frame is checked on your Mac and thrown away. Nothing is saved or sent." },
-        { title: "Pro", body: "One purchase: check more often, finer sensitivity, and your posture history." }
+        { title: "Slouch, and it glows", body: "Green, then yellow, then slowly a deep orange. No pop-ups, no nagging. Your work stays right where it is." },
+        { title: "Set up in seconds", body: "Sit up straight once and click. It remembers your good posture." },
+        { title: "Made to be quiet", body: "It lives in the menu bar, with the sound off until you turn it on. Need a break? Rest for 10 minutes." },
+        { title: "Private by design", body: "Every 5 minutes it takes a two-second look, then turns the camera off. Every frame is checked on your Mac and thrown away." },
+        { title: "Tech Neck Alert +", body: "One purchase: check more often, extra sensitivity, and your posture history." },
+        { title: "Good to know", body: "On Macs without a notch, the color glows from the top edge of the screen. It's a reminder, not a medical device. Previously called Back Off." }
       ]
     }
   },

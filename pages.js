@@ -52,7 +52,9 @@
       document.head.appendChild(ld);
     }
     var d = a.detail || {}, h = "";
-    h += '<a class="back" href="apps.html">← All apps</a>';
+    h += '<div class="bar"><a class="back" href="apps.html">← All apps</a><button class="share" type="button">' +
+      '<svg aria-hidden="true" width="18" height="20" viewBox="0 0 18 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 7.5H2.5v11h13v-11h-3M9 12.5V1.5M5.5 5 9 1.5 12.5 5"/></svg>' +
+      '<span aria-live="polite">Share</span></button></div>';
     h += '<div class="app-hero">' + thumb(a) + '<div>' + el(a.name, "h1") + el(a.tagline, "p", "tag") + '</div>' + get(a) + '</div>';
     h += el(d.intro || a.desc, "p", "lead");
     // screenshots in a row that slides sideways (swipe, trackpad, or the arrows)
@@ -78,6 +80,14 @@
     if (L.support) more.push('<a href="' + esc(L.support) + '">Support</a>');
     if (more.length) h += '<p class="app-links">' + more.join("") + '</p>';
     page.innerHTML = h;
+    page.querySelector(".share").addEventListener("click", function () {
+      if (navigator.share) { navigator.share({ title: a.name, text: a.name + ": " + a.tagline, url: url }).catch(function () {}); return; }   // closing the sheet also rejects
+      var label = this.querySelector("span");
+      navigator.clipboard.writeText(url).then(function () {
+        label.textContent = "Link copied";
+        setTimeout(function () { label.textContent = "Share"; }, 2000);
+      }).catch(function () { prompt("Copy this link", url); });
+    });
     var strip = page.querySelector(".shots");
     if (!strip) return;
     // Reserve each slot before loading. Retry a failed request once, then let the visitor retry.
