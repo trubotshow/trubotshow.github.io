@@ -24,149 +24,7 @@
    placeholder: true 인 것은 자리를 채우려고 넣은 가짜 예시예요. 진짜 앱이 생기면 하나씩 바꿔 주세요.
    ========================================================= */
 window.TRUBOT_APPS = [
-  {
-    id: "backoff",
-    name: "Back Off",
-    status: "live",
-    model: "case", icon: "o",
-    color: "#5ef4dc",
-    thumb: "apps/backoff.png",
-    tagline: "Get an alert when you lean too close.",
-    desc: "A tiny Mac app. Lean toward the screen and Trubot pops out of the notch.",
-    links: { appStore: "https://apps.apple.com/app/id6834271182", support: "support.html", privacy: "privacy-backoff.html" },
-    platform: "Mac",
-    shots: ["apps/backoff/1.jpg", "apps/backoff/2.jpg", "apps/backoff/3.jpg", "apps/backoff/4.jpg", "apps/backoff/5.jpg", "apps/backoff/6.jpg"],
-    wideShots: true,
-    detail: {
-      intro: "Lean toward the screen and Trubot pops out of the notch to give you a look. Sit back and he smiles.",
-      sections: [
-        { title: "Lean in, he's out", body: "When your head creeps forward and stays there, Trubot grows out of the notch." },
-        { title: "Sit back, get a smile", body: "Fix your posture and he calms down and slips back in." },
-        { title: "Private", body: "A quick look once a minute. Each frame is checked on your Mac and thrown away. Nothing is saved or sent." },
-        { title: "Pro", body: "One purchase: check more often, finer sensitivity, and your posture history." }
-      ]
-    }
-  },
-
-  {
-    id: "trudice",
-    name: "Trudice",
-    status: "live",
-    model: "dice",
-    color: "#f4f2ee",
-    thumb: "apps/trudice.png",
-    tagline: "Roll dice and keep score on game night.",
-    wall: { image: "apps/trudice.png" },      /* 임시: 아이콘. 미리보기 사진·영상이 생기면 바꾸기 */
-    desc: "Dice, a shelf for your board games, and a record of who won. Hold, shake, let go.",
-    links: { appStore: "https://apps.apple.com/app/id6833498409", support: "support.html", privacy: "privacy.html" },
-    platform: "iPhone & iPad",
-    shots: ["apps/trudice/1.jpg?v=1.2", "apps/trudice/2.jpg?v=1.2", "apps/trudice/3.jpg?v=1.2", "apps/trudice/4.jpg?v=1.2", "apps/trudice/5.jpg?v=1.2", "apps/trudice/6.jpg?v=1.2", "apps/trudice/7.jpg?v=1.2", "apps/trudice/8.jpg?v=1.2"],
-    detail: {
-      intro: "Roll the dice. Write down who won. Bring it up until the next game night.",
-      sections: [
-        { title: "Roll", body: "Hold, shake, let go. Flick to throw them that way. Spread two fingers for another die, pinch for one less." },
-        { title: "The shelf", body: "Snap your board game boxes and line them up. Keep player count, play time and your house rules inside each box." },
-        { title: "The records", body: "A few taps when a game ends. Full ranking, winner only, loser only, or scores. See who wins the most, by game, person or group." },
-        { title: "Faces", body: "Pick a face for everyone, or make one that looks like you from a selfie. The selfie itself is never saved." },
-        { title: "Stays on your phone", body: "No sign-up. Your records and photos stay on your device unless you share or export them." }
-      ]
-    }
-  },
-
-  {
-    id: "henfocus",
-    name: "Cluckodoro",
-    status: "live",
-    model: "egg",
-    color: "#f3ebde",
-    thumb: "apps/henfocus.png",
-    tagline: "Collect eggs as your focus timer runs.",
-    desc: "A focus clock with a hen on your table. Every ten minutes of focus, she lays you an egg.",
-    links: { appStore: "https://apps.apple.com/app/id6833814588", support: "support.html", privacy: "privacy-henfocus.html" },
-    platform: "iPhone & iPad",
-    shots: ["apps/henfocus/1.jpg?v=1.4", "apps/henfocus/2.jpg?v=1.4", "apps/henfocus/3.jpg?v=1.4", "apps/henfocus/4.jpg?v=1.4", "apps/henfocus/5.jpg?v=1.4", "apps/henfocus/6.jpg?v=1.4"],
-    detail: {
-      intro: "A hen lives on your table. Focus, and she lays you an egg every ten minutes, and a golden one on the hour.",
-      sections: [
-        { title: "Focus", body: "Tap to start an hour. Tap the little clock to pause, and the hen falls asleep." },
-        { title: "Eggs", body: "An egg every ten minutes, a golden one on the hour, and on into the next hour." },
-        { title: "Cluckodoro+", body: "One purchase, once: a felt nest where her eggs hatch into chicks, a rooster, a perch, a water bowl and a wider table." },
-        { title: "The egg tray", body: "Every egg you collect goes into a calendar, one day at a time, and onto a widget on your home screen." },
-        { title: "Nothing else", body: "No sign-up, no ads, no subscriptions, no tracking. Your eggs are backed up only to your own iCloud." }
-      ]
-    }
-  },
-
-  {
-    id: "earthtalk",
-    name: "Earthtalk",
-    status: "live",
-    model: "case",
-    color: "#f2f2f7",
-    thumb: "apps/earthtalk.png",
-    tagline: "Translate face-to-face conversations.",
-    desc: "A translator you put between two people. Speak, and your words cross the middle as light, in their language.",
-    links: { appStore: "https://apps.apple.com/app/id6838726437", support: "support.html", privacy: "privacy-earthtalk.html" },
-    platform: "iPhone",
-    shots: ["apps/earthtalk/1.jpg", "apps/earthtalk/2.jpg", "apps/earthtalk/3.jpg", "apps/earthtalk/4.jpg", "apps/earthtalk/5.jpg", "apps/earthtalk/6.jpg"],
-    detail: {
-      intro: "Put your iPhone between you and someone else. Speak, and your words cross the screen in their language.",
-      sections: [
-        { title: "Face to face", body: "Each of you gets half the screen, turned to face you." },
-        { title: "Nine languages", body: "Korean, English, Japanese, Chinese, Spanish, French, German, Vietnamese and Thai." },
-        { title: "Text and photos", body: "Type, or point the camera at a sign or a menu." },
-        { title: "Offline and private", body: "Works offline with downloaded languages. Nothing leaves your iPhone." }
-      ]
-    }
-  },
-
-  {
-    id: "lifecard",
-    name: "Life Card",
-    status: "live",
-    model: "case", icon: "dots",
-    color: "#1a8ff0",
-    thumb: "apps/lifecard.png",
-    tagline: "See your life as a grid of fading lights.",
-    desc: "Your whole life on one glass card. Every second, one light goes out.",
-    links: { appStore: "https://apps.apple.com/app/id6841567057", support: "support.html", privacy: "privacy-lifecard.html" },
-    platform: "iPhone",
-    shots: ["apps/lifecard/1.jpg?v=1.0", "apps/lifecard/2.jpg?v=1.0", "apps/lifecard/3.jpg?v=1.0", "apps/lifecard/4.jpg?v=1.0", "apps/lifecard/5.jpg?v=1.0", "apps/lifecard/6.jpg?v=1.0"],
-    detail: {
-      intro: "Enter your name, your birthday and the day you hope to live to. Every year becomes a tile of light; the years behind you have gone dark.",
-      sections: [
-        { title: "No numbers", body: "The front only shows, quietly, that time is passing." },
-        { title: "Go in", body: "Tap from your whole life to this year, this month, today, this minute, down to the second ticking now." },
-        { title: "A real object", body: "Ray-traced glass in a photo studio. Six colors of light, five materials." },
-        { title: "Life Card +", body: "One purchase adds up to 30 D-day cards. Nothing leaves your iPhone." }
-      ]
-    }
-  },
-
-  {
-    id: "scrapit",
-    name: "Scrapit",
-    status: "soon",
-    model: "case", icon: "note",
-    color: "#ffd84d",
-    thumb: "apps/scrapit.png",
-    tagline: "Pin paper notes, photos, and lists to a wall.",
-    desc: "Paper notes on a wall. Done with one? Crumple it and throw it off the edge.",
-    links: { support: "support.html", privacy: "privacy-scrapit.html" },
-    platform: "iPhone & iPad",
-    shots: ["apps/scrapit/1.jpg", "apps/scrapit/2.jpg", "apps/scrapit/3.jpg", "apps/scrapit/4.jpg", "apps/scrapit/5.jpg", "apps/scrapit/6.jpg"],
-    detail: {
-      intro: "Your notes hang on a wall like real paper. Tap one to lift it, tap again to write. When it's done, press and hold: it crumples into a ball you can fling off the screen.",
-      sections: [
-        { title: "Crumple to delete", body: "Press and hold and the paper folds into a ball, with a crinkle you can feel. Throw it off the edge and it's gone." },
-        { title: "Five kinds of paper", body: "Notes, checklists, voice notes that write themselves, photos as polaroids, and D-day countdowns." },
-        { title: "A wall that fits", body: "Notes find their own spot and the wall zooms to show them all. Six walls to choose from, one per page." },
-        { title: "One page free", body: "Plus, bought once, adds five more pages." },
-        { title: "Nothing else", body: "No sign-up, no ads, no tracking. Voice is turned into text on your iPhone and never saved." }
-      ]
-    }
-  },
-
+  // newest first; not out yet goes last
   {
     id: "clothescall",
     name: "Clothes Call",
@@ -196,6 +54,149 @@ window.TRUBOT_APPS = [
         { title: "Runway and closet", body: "Your looks stand in a row in a lit studio, or three to a row in the closet. Filter by season and occasion." },
         { title: "30 looks free", body: "Clothes Call+, bought once, lets you make up to 300." },
         { title: "Nothing leaves your iPhone", body: "Made on your iPhone with Apple's Vision. No generative AI, no sign-up, no ads. The video you film is deleted once the look is made." }
+      ]
+    }
+  },
+
+  {
+    id: "lifecard",
+    name: "Life Card",
+    status: "live",
+    model: "case", icon: "dots",
+    color: "#1a8ff0",
+    thumb: "apps/lifecard.png",
+    tagline: "See your life as a grid of fading lights.",
+    desc: "Your whole life on one glass card. Every second, one light goes out.",
+    links: { appStore: "https://apps.apple.com/app/id6841567057", support: "support.html", privacy: "privacy-lifecard.html" },
+    platform: "iPhone",
+    shots: ["apps/lifecard/1.jpg?v=1.0", "apps/lifecard/2.jpg?v=1.0", "apps/lifecard/3.jpg?v=1.0", "apps/lifecard/4.jpg?v=1.0", "apps/lifecard/5.jpg?v=1.0", "apps/lifecard/6.jpg?v=1.0"],
+    detail: {
+      intro: "Enter your name, your birthday and the day you hope to live to. Every year becomes a tile of light; the years behind you have gone dark.",
+      sections: [
+        { title: "No numbers", body: "The front only shows, quietly, that time is passing." },
+        { title: "Go in", body: "Tap from your whole life to this year, this month, today, this minute, down to the second ticking now." },
+        { title: "A real object", body: "Ray-traced glass in a photo studio. Six colors of light, five materials." },
+        { title: "Life Card +", body: "One purchase adds up to 30 D-day cards. Nothing leaves your iPhone." }
+      ]
+    }
+  },
+
+  {
+    id: "earthtalk",
+    name: "Earthtalk",
+    status: "live",
+    model: "case",
+    color: "#f2f2f7",
+    thumb: "apps/earthtalk.png",
+    tagline: "Translate face-to-face conversations.",
+    desc: "A translator you put between two people. Speak, and your words cross the middle as light, in their language.",
+    links: { appStore: "https://apps.apple.com/app/id6838726437", support: "support.html", privacy: "privacy-earthtalk.html" },
+    platform: "iPhone",
+    shots: ["apps/earthtalk/1.jpg", "apps/earthtalk/2.jpg", "apps/earthtalk/3.jpg", "apps/earthtalk/4.jpg", "apps/earthtalk/5.jpg", "apps/earthtalk/6.jpg"],
+    detail: {
+      intro: "Put your iPhone between you and someone else. Speak, and your words cross the screen in their language.",
+      sections: [
+        { title: "Face to face", body: "Each of you gets half the screen, turned to face you." },
+        { title: "Nine languages", body: "Korean, English, Japanese, Chinese, Spanish, French, German, Vietnamese and Thai." },
+        { title: "Text and photos", body: "Type, or point the camera at a sign or a menu." },
+        { title: "Offline and private", body: "Works offline with downloaded languages. Nothing leaves your iPhone." }
+      ]
+    }
+  },
+
+  {
+    id: "backoff",
+    name: "Back Off",
+    status: "live",
+    model: "case", icon: "o",
+    color: "#5ef4dc",
+    thumb: "apps/backoff.png?v=2",
+    tagline: "Get an alert when you lean too close.",
+    desc: "A tiny Mac app. Lean toward the screen and Trubot pops out of the notch.",
+    links: { appStore: "https://apps.apple.com/app/id6834271182", support: "support.html", privacy: "privacy-backoff.html" },
+    platform: "Mac",
+    shots: ["apps/backoff/1.jpg", "apps/backoff/2.jpg", "apps/backoff/3.jpg", "apps/backoff/4.jpg", "apps/backoff/5.jpg", "apps/backoff/6.jpg"],
+    wideShots: true,
+    detail: {
+      intro: "Lean toward the screen and Trubot pops out of the notch to give you a look. Sit back and he smiles.",
+      sections: [
+        { title: "Lean in, he's out", body: "When your head creeps forward and stays there, Trubot grows out of the notch." },
+        { title: "Sit back, get a smile", body: "Fix your posture and he calms down and slips back in." },
+        { title: "Private", body: "A quick look once a minute. Each frame is checked on your Mac and thrown away. Nothing is saved or sent." },
+        { title: "Pro", body: "One purchase: check more often, finer sensitivity, and your posture history." }
+      ]
+    }
+  },
+
+  {
+    id: "henfocus",
+    name: "Cluckodoro",
+    status: "live",
+    model: "egg",
+    color: "#f3ebde",
+    thumb: "apps/henfocus.png",
+    tagline: "Collect eggs as your focus timer runs.",
+    desc: "A focus clock with a hen on your table. Every ten minutes of focus, she lays you an egg.",
+    links: { appStore: "https://apps.apple.com/app/id6833814588", support: "support.html", privacy: "privacy-henfocus.html" },
+    platform: "iPhone & iPad",
+    shots: ["apps/henfocus/1.jpg?v=1.4", "apps/henfocus/2.jpg?v=1.4", "apps/henfocus/3.jpg?v=1.4", "apps/henfocus/4.jpg?v=1.4", "apps/henfocus/5.jpg?v=1.4", "apps/henfocus/6.jpg?v=1.4"],
+    detail: {
+      intro: "A hen lives on your table. Focus, and she lays you an egg every ten minutes, and a golden one on the hour.",
+      sections: [
+        { title: "Focus", body: "Tap to start an hour. Tap the little clock to pause, and the hen falls asleep." },
+        { title: "Eggs", body: "An egg every ten minutes, a golden one on the hour, and on into the next hour." },
+        { title: "Cluckodoro+", body: "One purchase, once: a felt nest where her eggs hatch into chicks, a rooster, a perch, a water bowl and a wider table." },
+        { title: "The egg tray", body: "Every egg you collect goes into a calendar, one day at a time, and onto a widget on your home screen." },
+        { title: "Nothing else", body: "No sign-up, no ads, no subscriptions, no tracking. Your eggs are backed up only to your own iCloud." }
+      ]
+    }
+  },
+
+  {
+    id: "trudice",
+    name: "Roll & Brag",
+    status: "live",
+    model: "dice",
+    color: "#f4f2ee",
+    thumb: "apps/trudice.png",
+    tagline: "Roll dice and keep score on game night.",
+    wall: { image: "apps/trudice.png" },      /* 임시: 아이콘. 미리보기 사진·영상이 생기면 바꾸기 */
+    desc: "Dice, a shelf for your board games, and a record of who won. Hold, shake, let go.",
+    links: { appStore: "https://apps.apple.com/app/id6833498409", support: "support.html", privacy: "privacy.html" },
+    platform: "iPhone & iPad",
+    shots: ["apps/trudice/1.jpg?v=1.3", "apps/trudice/2.jpg?v=1.3", "apps/trudice/3.jpg?v=1.3", "apps/trudice/4.jpg?v=1.3", "apps/trudice/5.jpg?v=1.3"],
+    detail: {
+      intro: "Roll the dice. Write down who won. Bring it up until the next game night.",
+      sections: [
+        { title: "Roll", body: "Hold, shake, let go. Flick to throw them that way. Spread two fingers for another die, pinch for one less." },
+        { title: "The shelf", body: "Snap your board game boxes and line them up. Keep player count, play time and your house rules inside each box." },
+        { title: "The records", body: "A few taps when a game ends. Full ranking, winner only, loser only, or scores. See who wins the most, by game, person or group." },
+        { title: "Faces", body: "Pick a face for everyone, or make one that looks like you from a selfie. The selfie itself is never saved." },
+        { title: "Stays on your phone", body: "No sign-up. Your records and photos stay on your device unless you share or export them." }
+      ]
+    }
+  },
+
+  {
+    id: "scrapit",
+    name: "Scrapit",
+    status: "soon",
+    model: "case", icon: "note",
+    color: "#ffd84d",
+    thumb: "apps/scrapit.png",
+    tagline: "Pin paper notes, photos, and lists to a wall.",
+    desc: "Paper notes on a wall. Done with one? Crumple it and throw it off the edge.",
+    links: { support: "support.html", privacy: "privacy-scrapit.html" },
+    platform: "iPhone & iPad",
+    shots: ["apps/scrapit/1.jpg", "apps/scrapit/2.jpg", "apps/scrapit/3.jpg", "apps/scrapit/4.jpg", "apps/scrapit/5.jpg", "apps/scrapit/6.jpg"],
+    detail: {
+      intro: "Your notes hang on a wall like real paper. Tap one to lift it, tap again to write. When it's done, press and hold: it crumples into a ball you can fling off the screen.",
+      sections: [
+        { title: "Crumple to delete", body: "Press and hold and the paper folds into a ball, with a crinkle you can feel. Throw it off the edge and it's gone." },
+        { title: "Five kinds of paper", body: "Notes, checklists, voice notes that write themselves, photos as polaroids, and D-day countdowns." },
+        { title: "A wall that fits", body: "Notes find their own spot and the wall zooms to show them all. Six walls to choose from, one per page." },
+        { title: "One page free", body: "Plus, bought once, adds five more pages." },
+        { title: "Nothing else", body: "No sign-up, no ads, no tracking. Voice is turned into text on your iPhone and never saved." }
       ]
     }
   },
